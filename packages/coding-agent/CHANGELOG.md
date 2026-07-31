@@ -4,14 +4,12 @@
 
 ### Added
 
-- Extensions can explicitly schedule a registered extension command at the current agent operation's settled boundary with `pi.queueCommand()`.
 - Added chainable `pi.registerMarkdownTransformer()` hooks for display-only transformation of user and assistant Markdown.
 - Added `--alt` to run interactive mode with the alternate-screen TUI ([#7304](https://github.com/earendil-works/pi/issues/7304)).
 - Added a sticky editor, status, widget, and footer dock to `--alt` mode while keeping the transcript independently scrollable.
 
 ### Fixed
 
-- Fixed the LLM-callable reload example to use the native control queue instead of sending model-visible slash-prefixed user text.
 - Fixed custom editors not inheriting the default editor's autocomplete dropdown item limit ([#7333](https://github.com/earendil-works/pi/issues/7333)).
 - Fixed malformed resource arrays in package manifests crashing session startup ([#7187](https://github.com/earendil-works/pi/issues/7187)).
 - Fixed the DOOM overlay example downloading its shareware WAD from a dead URL.
